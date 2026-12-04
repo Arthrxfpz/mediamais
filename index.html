@@ -11,36 +11,34 @@
 <script>try{if(localStorage.getItem("mp_glass")==="0")document.documentElement.classList.add("glass-off")}catch(e){}</script>
 <style id="mp-glass-css">
 html:not(.glass-off){
-  --gl-card:rgba(255,255,255,.065);
-  --gl-chip:rgba(255,255,255,.085);
-  --gl-sheet:rgba(26,26,31,.74);
-  --gl-bd:rgba(255,255,255,.11);
-  --gl-hi:inset 0 1px 0 rgba(255,255,255,.08);
-  --gl-sh:0 12px 32px -16px rgba(0,0,0,.65);
-  --gl-blur:saturate(180%) blur(22px);
-  --gl-blur-s:saturate(160%) blur(14px);
+  --gl-card:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.035));
+  --gl-chip:rgba(255,255,255,.065);
+  --gl-sheet:linear-gradient(180deg,rgba(40,40,46,.8),rgba(24,24,29,.84));
+  --gl-bd:rgba(255,255,255,.085);
+  --gl-hi:inset 0 1px 0 rgba(255,255,255,.07),inset 0 0 0 .5px rgba(255,255,255,.035);
+  --gl-sh:0 1px 2px rgba(0,0,0,.28),0 8px 24px -12px rgba(0,0,0,.55);
+  --gl-blur:saturate(170%) blur(20px);
+  --gl-blur-s:saturate(150%) blur(12px);
 }
 html:not(.glass-off)[data-theme=light]{
-  --gl-card:rgba(255,255,255,.6);
-  --gl-chip:rgba(255,255,255,.72);
-  --gl-sheet:rgba(255,255,255,.82);
-  --gl-bd:rgba(15,23,42,.07);
-  --gl-hi:inset 0 1px 0 rgba(255,255,255,.95);
-  --gl-sh:0 10px 28px -16px rgba(15,23,42,.22);
+  --gl-card:linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,255,255,.72));
+  --gl-chip:rgba(255,255,255,.78);
+  --gl-sheet:linear-gradient(180deg,rgba(255,255,255,.93),rgba(255,255,255,.8));
+  --gl-bd:rgba(15,23,42,.075);
+  --gl-hi:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 .5px rgba(15,23,42,.03);
+  --gl-sh:0 1px 2px rgba(15,23,42,.05),0 8px 24px -14px rgba(15,23,42,.2);
 }
 html:not(.glass-off) body{isolation:isolate}
 html:not(.glass-off) body::after{
   content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:
-    radial-gradient(520px circle at 10% -6%,rgba(10,132,255,.13),transparent 62%),
-    radial-gradient(460px circle at 98% 102%,rgba(191,90,242,.10),transparent 60%),
-    radial-gradient(380px circle at 62% 46%,rgba(100,210,255,.06),transparent 66%);
+    radial-gradient(360px circle at 8% -4%,rgba(10,132,255,.07),transparent 65%),
+    radial-gradient(320px circle at 100% 100%,rgba(191,90,242,.05),transparent 65%);
 }
 html:not(.glass-off)[data-theme=light] body::after{
   background:
-    radial-gradient(520px circle at 10% -6%,rgba(0,85,232,.10),transparent 62%),
-    radial-gradient(460px circle at 98% 102%,rgba(99,24,192,.07),transparent 60%),
-    radial-gradient(380px circle at 62% 46%,rgba(0,150,255,.05),transparent 66%);
+    radial-gradient(360px circle at 8% -4%,rgba(0,85,232,.045),transparent 65%),
+    radial-gradient(320px circle at 100% 100%,rgba(99,24,192,.035),transparent 65%);
 }
 
 /* cartões e listas */
