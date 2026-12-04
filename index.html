@@ -529,6 +529,25 @@ function _calBdayRow(f,ds){var age=Number(String(ds).slice(0,4))-Number(f.nasc.s
   setInterval(render,30000);
 })();
 </script>
+<style id="hdr-final">
+/* Cabeçalho único: voltar · título + subtítulo · fechar (Configurações, Amizades, Perfil) */
+#gear-popover .settings-sheet-header{display:grid!important;grid-template-columns:40px minmax(0,1fr) 40px!important;align-items:center!important;justify-content:normal!important;gap:8px!important;position:relative!important;flex:none!important;padding:14px 16px 12px!important;border-top:0!important;border-bottom:1px solid var(--line3)!important}
+#gear-popover .settings-sheet-header>.gs-back,
+#gear-popover .settings-sheet-header>.settings-sheet-close{display:flex!important;position:static!important;inset:auto!important;transform:none!important;margin:0!important;width:40px!important;height:40px!important;min-width:40px!important;border-radius:14px!important;border:1px solid var(--line2)!important;background:var(--bg2)!important;color:var(--t1)!important;align-items:center!important;justify-content:center!important;padding:0!important;cursor:pointer}
+#gear-popover .settings-sheet-header>.gs-back svg,
+#gear-popover .settings-sheet-header>.settings-sheet-close svg{width:18px!important;height:18px!important;display:block!important}
+#gear-popover .settings-sheet-header>.settings-sheet-icon{display:none!important}
+#gear-popover .settings-sheet-info{display:block!important;min-width:0!important;margin:0!important;padding:0!important;text-align:center!important}
+#gear-popover .settings-sheet-title{font-size:16px!important;font-weight:700!important;letter-spacing:-.3px!important;line-height:1.2!important;color:var(--t1)!important;text-align:center!important}
+#gear-popover .settings-sheet-sub{display:block!important;font-size:11.5px!important;font-weight:500!important;color:var(--t3)!important;margin-top:2px!important;letter-spacing:-.1px!important;white-space:normal!important;text-align:center!important}
+
+html #amz-overlay .amz-head .amz-top{display:grid!important;grid-template-columns:40px minmax(0,1fr) 40px!important;align-items:center!important;gap:8px!important;margin:0 0 14px!important}
+html #amz-overlay .amz-head .amz-top>.amz-x{display:grid!important;place-items:center!important;width:40px!important;height:40px!important;min-width:40px!important;border-radius:14px!important;border:1px solid var(--line2)!important;background:var(--bg2)!important;color:var(--t1)!important;padding:0!important;margin:0!important}
+html #amz-overlay .amz-head:not(.ch) .amz-top>.amz-x{display:grid!important}
+html #amz-overlay .amz-head .amz-top>.amz-x svg{width:18px!important;height:18px!important}
+html #amz-overlay .amz-head .amz-top h2{margin:0!important;min-width:0!important;text-align:center!important;font-size:16px!important;font-weight:700!important;letter-spacing:-.3px!important;line-height:1.2!important;display:flex!important;flex-direction:column!important;align-items:center!important;color:var(--t1)!important}
+html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px!important;font-weight:500!important;color:var(--t3)!important;margin-top:2px!important;letter-spacing:-.1px!important}
+</style>
 </body>
 
 
