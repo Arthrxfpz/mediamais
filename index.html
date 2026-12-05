@@ -558,6 +558,7 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
 </style>
 <style id="nav-glass">
 @media(max-width:767px){
+  /* Barra inferior */
   .nav{
     padding:5px!important;border-radius:28px!important;
     background:rgba(20,20,24,.16)!important;
@@ -572,40 +573,54 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
     box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 30px -16px rgba(15,23,42,.3)!important;
   }
 
-  /* Itens ficam dentro da barra, com a área de seleção inteira (ícone + texto) */
-  .nav .nav-pill{display:none!important}
-  .nav .nav-btn{
-    min-height:46px;padding:4px 2px;border-radius:999px;gap:2px;
-    border:.5px solid transparent;
-    transition:background .35s var(--ease-ios),box-shadow .35s var(--ease-ios),border-color .35s var(--ease-ios);
+  /* Pílula deslizante (controlada pelo script de navegação): cobre o item inteiro */
+  .nav .nav-pill{
+    display:block!important;opacity:1!important;width:0;
+    border-radius:999px!important;
+    background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.07))!important;
+    border:.5px solid rgba(255,255,255,.18)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 4px 14px -8px rgba(0,0,0,.4)!important;
   }
-  .nav .nav-btn .nav-btn-icon{height:24px}
-  .nav .nav-btn span{font-size:10px;line-height:1.1;font-weight:600;color:rgba(255,255,255,.6)!important;letter-spacing:0}
-  .nav .nav-btn .nav-fi{fill:currentColor!important;stroke:none!important;color:rgba(255,255,255,.7);width:19px;height:19px}
+  [data-theme=light] .nav .nav-pill{
+    background:linear-gradient(180deg,rgba(255,255,255,.6),rgba(255,255,255,.25))!important;
+    border-color:rgba(255,255,255,.7)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 14px -8px rgba(15,23,42,.25)!important;
+  }
 
-  /* Selecionado: pílula de vidro transparente, dentro da barra */
-  .nav .nav-btn.active{
-    border-radius:999px;
-    background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.07));
-    border-color:rgba(255,255,255,.18);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 4px 14px -8px rgba(0,0,0,.4);
+  /* Itens: área inteira clicável; ícone no topo e texto embaixo, ambos sobre a pílula */
+  .nav .nav-btn{
+    height:46px;min-height:46px;padding:0;border:0;border-radius:999px;
+    background:none!important;box-shadow:none!important;transform:none!important;
+    transition:none;
   }
+  .nav .nav-btn:active{transform:none!important;opacity:1!important}
+  .nav .nav-btn.active{background:none!important;box-shadow:none!important;border-color:transparent!important}
+  .nav .nav-btn .nav-btn-icon{
+    position:absolute;inset:0;width:auto!important;height:auto!important;
+    background:none!important;box-shadow:none!important;border-radius:0;transform:none!important;
+    display:flex;align-items:flex-start;justify-content:center;padding-top:6px;pointer-events:none;
+  }
+  .nav .nav-btn .nav-avatar{width:20px;height:20px;font-size:9px}
+  .nav .nav-btn span{
+    position:absolute;left:0;right:0;bottom:4px;text-align:center;
+    font-size:10px;line-height:1.1;font-weight:600;letter-spacing:0;
+    color:rgba(255,255,255,.6)!important;pointer-events:none;
+  }
+  .nav .nav-btn .nav-fi{
+    fill:currentColor!important;stroke:none!important;color:rgba(255,255,255,.7);
+    width:19px;height:19px;transition:transform .2s var(--ease-ios);
+  }
+  .nav .nav-btn--pressed .nav-fi,.nav .nav-btn:active .nav-fi{transform:scale(.86)}
   .nav .nav-btn.active .nav-fi{color:#fff}
   .nav .nav-btn.active span{color:#fff!important;font-weight:700!important}
 
   /* Tema claro */
   [data-theme=light] .nav .nav-btn span{color:rgba(14,17,24,.6)!important}
   [data-theme=light] .nav .nav-btn .nav-fi{color:rgba(14,17,24,.6)}
-  [data-theme=light] .nav .nav-btn.active{
-    border-radius:999px;
-    background:linear-gradient(180deg,rgba(255,255,255,.6),rgba(255,255,255,.25));
-    border-color:rgba(255,255,255,.7);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 14px -8px rgba(15,23,42,.25);
-  }
   [data-theme=light] .nav .nav-btn.active .nav-fi{color:#0E1118}
   [data-theme=light] .nav .nav-btn.active span{color:#0E1118!important}
 }
-/* Desktop: mantém o mesmo visual de ícone preenchido na barra lateral */
+/* Desktop: ícones preenchidos na barra lateral */
 @media(min-width:768px){
   .nav .nav-btn .nav-fi{fill:currentColor!important;stroke:none!important;color:var(--t3);width:19px;height:19px}
   .nav .nav-btn.active .nav-fi{color:var(--gold)}
