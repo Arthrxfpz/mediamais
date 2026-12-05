@@ -725,6 +725,17 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
 [data-theme=light] .sched-break .sched-break-line{background:rgba(15,23,42,.12)!important}
 [data-theme=light] .sched-break .sched-break-txt{color:#1C1C22!important}
 </style>
+<style id="confirm-center">
+/* Seta do recreio segue a cor do texto */
+[data-theme=dark] .sched-break .sb-chev{stroke:#fff!important}
+[data-theme=light] .sched-break .sb-chev{stroke:#1C1C22!important}
+
+/* Pop-ups de confirmação centralizados no celular */
+@media(max-width:767px){
+  .confirm-overlay{align-items:center!important;justify-content:center!important;padding:0 24px!important}
+  .confirm-box{width:100%!important;max-width:360px;margin:0!important;animation:cfPop .28s var(--ease-spring)!important}
+}
+</style>
 </body>
 
 
