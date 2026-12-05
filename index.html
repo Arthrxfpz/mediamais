@@ -837,6 +837,18 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
 .settings-row-icon,.settings-row-icon svg{color:#FFFFFF!important;stroke:#FFFFFF!important}
 .settings-row-title{color:#FFFFFF!important}
 </style>
+<style id="settings-switch-fix">
+/* Interruptor de ativado/desativado: knob e trilho alinhados (ligado = gold, desligado = cinza) */
+#gear-popover .settings-switch{width:50px!important;height:30px!important;border-radius:15px!important}
+#gear-popover .settings-switch:after{width:26px!important;height:26px!important;top:2px!important;left:2px!important}
+#gear-popover .settings-toggle-row.on .settings-switch{background:var(--gold)!important}
+#gear-popover .settings-toggle-row.on .settings-switch:after{transform:translateX(20px)!important}
+</style>
+<style id="tema-card-242">
+/* Modo de cor: cartão em #242424 nos dois temas */
+[data-theme=dark] .mp-tema-card,
+[data-theme=light] .mp-tema-card{background:#242424!important;--t1:#FFFFFF;--t2:#D4D4DA;--t3:#9A9AA2;--line2:rgba(255,255,255,.1);--line:rgba(255,255,255,.12)}
+</style>
 </body>
 
 
