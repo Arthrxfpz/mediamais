@@ -562,10 +562,10 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
   .nav{
     bottom:calc(6px + env(safe-area-inset-bottom))!important;
     padding:6px!important;border-radius:31px!important;
-    background:linear-gradient(180deg,rgba(46,46,46,.48),rgba(21,21,21,.42))!important;
+    background:rgba(21,21,21,.42)!important;
     -webkit-backdrop-filter:saturate(200%) blur(30px)!important;
     backdrop-filter:saturate(200%) blur(30px)!important;
-    border:0!important;
+    border:.5px solid rgba(255,255,255,.1)!important;
     box-shadow:0 14px 34px -14px rgba(0,0,0,.5)!important;
   }
   [data-theme=light] .nav{
@@ -693,6 +693,12 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
 </style>
 <style id="amz-tab-icon">
 .amz-tabs .amz-tab.on svg,.amz-tabs .amz-tab.on svg *{
+  stroke:var(--gold)!important;color:var(--gold)!important;
+}
+</style>
+<style id="amz-tab-icon-2">
+html #amz-overlay .amz-tabs .amz-tab.on svg,
+html #amz-overlay .amz-tabs .amz-tab.on svg *{
   stroke:var(--gold)!important;color:var(--gold)!important;
 }
 </style>
