@@ -860,6 +860,21 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
 [data-theme=dark] .settings-row-title{color:#FFFFFF!important}
 [data-theme=light] .settings-row-icon,[data-theme=light] .settings-row-icon svg{color:#1C1C22!important;stroke:#1C1C22!important}
 </style>
+<style id="video-transitions">
+/* Transições no estilo do vídeo: a página desliza e o conteúdo entra em sequência */
+@keyframes vtItemIn{0%{opacity:0;transform:translateX(22px)}100%{opacity:1;transform:none}}
+@keyframes vtItemInL{0%{opacity:0;transform:translateX(-22px)}100%{opacity:1;transform:none}}
+@media(max-width:767px){
+  .page-slide.is-entering-push>*{animation:vtItemIn .36s cubic-bezier(.32,.72,0,1) both}
+  .page-slide.is-entering-pop>*{animation:vtItemInL .36s cubic-bezier(.32,.72,0,1) both}
+  .page-slide.is-entering-push>*:nth-child(2),.page-slide.is-entering-pop>*:nth-child(2){animation-delay:.04s}
+  .page-slide.is-entering-push>*:nth-child(3),.page-slide.is-entering-pop>*:nth-child(3){animation-delay:.08s}
+  .page-slide.is-entering-push>*:nth-child(n+4),.page-slide.is-entering-pop>*:nth-child(n+4){animation-delay:.12s}
+}
+@media(prefers-reduced-motion:reduce){
+  .page-slide.is-entering-push>*,.page-slide.is-entering-pop>*{animation:none!important}
+}
+</style>
 </body>
 
 
