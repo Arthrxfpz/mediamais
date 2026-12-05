@@ -780,6 +780,14 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
 [data-theme=light] .live-banner.weekend .lb-tag{color:#1C1C22!important}
 [data-theme=light] .live-banner.weekend .lb-tag .dot{background:#1C1C22!important}
 </style>
+<style id="weekend-fix-2">
+/* texto "Final de semana" acompanha a cor branca/preta (o texto vinha com cor fixa inline) */
+.live-banner.weekend .lb-tag span{color:#ECECF0!important}
+[data-theme=light] .live-banner.weekend .lb-tag span{color:#1C1C22!important}
+/* borda discreta do banner */
+.live-banner.weekend{border:1px solid rgba(255,255,255,.1)!important}
+[data-theme=light] .live-banner.weekend{border:1px solid rgba(0,0,0,.1)!important}
+</style>
 </body>
 
 
