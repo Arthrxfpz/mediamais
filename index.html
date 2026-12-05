@@ -736,6 +736,41 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
   .confirm-box{width:100%!important;max-width:360px;margin:0!important;animation:cfPop .28s var(--ease-spring)!important}
 }
 </style>
+<style id="top-modern">
+@media(max-width:767px){
+  /* Barra superior flutuante, arredondada e translúcida */
+  .top-fixed{
+    top:calc(env(safe-area-inset-top,0px) + 6px)!important;
+    left:8px!important;right:8px!important;width:auto!important;max-width:none!important;
+    transform:none!important;padding-top:0!important;
+    border-radius:26px!important;border:0!important;
+    background:rgba(21,21,21,.8)!important;
+    -webkit-backdrop-filter:saturate(190%) blur(26px)!important;
+    backdrop-filter:saturate(190%) blur(26px)!important;
+    box-shadow:0 10px 30px -14px rgba(0,0,0,.6)!important;
+    overflow:hidden;
+  }
+  .top-fixed:after{display:none!important}
+  [data-theme=light] .top-fixed{
+    background:rgba(226,230,238,.6)!important;
+    box-shadow:0 10px 26px -14px rgba(15,23,42,.3)!important;
+  }
+  .topbar{padding:10px 12px 8px!important;gap:8px!important}
+  .topbar-icon-group{background:none!important;border:0!important;gap:6px!important;height:auto!important;padding:0!important}
+  .topbar-icon-group .theme-btn{
+    width:34px!important;height:34px!important;border-radius:50%!important;
+    background:rgba(255,255,255,.07)!important;border:0!important;box-shadow:none!important;
+  }
+  [data-theme=light] .topbar-icon-group .theme-btn{background:rgba(15,23,42,.06)!important}
+  .topbar .weather-btn{
+    height:34px!important;border-radius:999px!important;border:0!important;
+    background:rgba(255,255,255,.07)!important;box-shadow:none!important;
+  }
+  [data-theme=light] .topbar .weather-btn{background:rgba(15,23,42,.06)!important}
+  .tabs-strip{padding:0 12px 10px!important}
+  .tab-btn{border-radius:999px!important}
+}
+</style>
 </body>
 
 
