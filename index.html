@@ -862,6 +862,32 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
 .amz-qrg .amz-it{background:#333!important;border-radius:12px!important}
 .amz-qrg .amz-row:active{background:rgba(255,255,255,.04)!important}
 </style>
+<style id="system-mode-242">
+/* Modo Sistema (escuro pelo aparelho): mesmos cartões em #242424 */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .mp-tema-m,
+  :root:not([data-theme=light]) .mp-grp,
+  :root:not([data-theme=light]) .settings-row,
+  :root:not([data-theme=light]) .settings-toggle-row,
+  :root:not([data-theme=light]) #gear-popover .settings-row,
+  :root:not([data-theme=light]) #gear-popover .settings-toggle-row,
+  :root:not([data-theme=light]) #gear-popover .mp-grp{background:#242424!important}
+  :root:not([data-theme=light]) .mp-grp .settings-row,
+  :root:not([data-theme=light]) .mp-grp .settings-toggle-row{background:transparent!important}
+  :root:not([data-theme=light]) .mp-tema-m .tp-prev{background:#1A1A1A}
+}
+/* Interruptor desligado com trilho visível */
+#gear-popover .settings-switch{background:#4A4A4A!important}
+#gear-popover .settings-toggle-row.on .settings-switch{background:var(--gold)!important}
+</style>
+<style id="qr-seam-fix">
+/* QR code: duas colunas com um único divisor, sem linha horizontal */
+.amz-qrg{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0!important}
+.amz-qrg .amz-row{flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:22px 12px!important;min-height:0!important}
+.amz-qrg .amz-row+.amz-row{border-top:0!important;border-left:.5px solid rgba(255,255,255,.1)!important}
+.amz-qrg .amz-ico{display:none!important}
+.amz-qrg .amz-iv{text-align:center}
+</style>
 </body>
 
 
