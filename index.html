@@ -569,9 +569,9 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
     box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 14px 34px -14px rgba(0,0,0,.5)!important;
   }
   [data-theme=light] .nav{
-    background:rgba(255,255,255,.14)!important;
-    border:.5px solid rgba(255,255,255,.55)!important;
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 30px -16px rgba(15,23,42,.3)!important;
+    background:rgba(226,230,238,.2)!important;
+    border:.5px solid rgba(255,255,255,.5)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 14px 30px -16px rgba(15,23,42,.3)!important;
   }
 
   /* Pílula deslizante (controlada pelo script de navegação): cobre o item inteiro */
@@ -583,9 +583,9 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
     box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 4px 14px -8px rgba(0,0,0,.4)!important;
   }
   [data-theme=light] .nav .nav-pill{
-    background:linear-gradient(180deg,rgba(255,255,255,.6),rgba(255,255,255,.25))!important;
+    background:linear-gradient(180deg,rgba(38,41,50,.8),rgba(38,41,50,.64))!important;
     border:0!important;
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 14px -8px rgba(15,23,42,.25)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 4px 14px -8px rgba(15,23,42,.4)!important;
   }
 
   /* Itens: área inteira clicável; ícone no topo e texto embaixo, ambos sobre a pílula */
@@ -618,8 +618,8 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
   /* Tema claro */
   [data-theme=light] .nav .nav-btn span{color:rgba(14,17,24,.6)!important}
   [data-theme=light] .nav .nav-btn .nav-fi{color:rgba(14,17,24,.6)}
-  [data-theme=light] .nav .nav-btn.active .nav-fi{color:var(--nav-ink,#0E1118)}
-  [data-theme=light] .nav .nav-btn.active span{color:var(--nav-ink,#0E1118)!important}
+  [data-theme=light] .nav .nav-btn.active .nav-fi{color:#E8E9EE}
+  [data-theme=light] .nav .nav-btn.active span{color:#E8E9EE!important}
 }
 /* Desktop: ícones preenchidos na barra lateral */
 @media(min-width:768px){
@@ -657,7 +657,7 @@ html #amz-overlay .amz-head .amz-tt-sub{display:block!important;font-size:11.5px
     return [r,g,b];
   }
   function tick(){
-    var mobile=window.innerWidth<768;
+    var mobile=window.innerWidth<768 && document.documentElement.getAttribute('data-theme')!=='light';
     if(mobile){
       var r=pill.getBoundingClientRect();
       var sc=document.getElementById('scroll-content');
