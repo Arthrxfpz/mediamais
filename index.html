@@ -818,6 +818,11 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
   .page-slide.is-entering-push>*,.page-slide.is-entering-pop>*{animation:none!important}
 }
 </style>
+<style id="sched-current-border">
+/* Matéria em andamento ("Agora"): borda neutra, sem azul */
+[data-theme=dark] .sched-item.current{border-color:var(--line2)!important;border-left-color:#FFFFFF!important}
+[data-theme=light] .sched-item.current{border-color:rgba(15,23,42,.12)!important}
+</style>
 </body>
 
 
