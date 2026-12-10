@@ -823,6 +823,18 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
 [data-theme=dark] .sched-item.current{border-color:var(--line2)!important;border-left-color:#FFFFFF!important}
 [data-theme=light] .sched-item.current{border-color:rgba(15,23,42,.12)!important}
 </style>
+<style id="resultado-eac-confirm">
+/* Resultado: sem ícone em "Todas as matérias" */
+.rm-sec .rm-chip .rm-ic{display:none!important}
+/* Aviso de recuperação (EAC): simples, sem azul */
+.notice{background:var(--bg2)!important;border:1px solid var(--line2)!important;box-shadow:none!important}
+.notice .notice-title{color:var(--t1)!important;font-weight:600}
+.notice .notice-body{color:var(--t2)!important}
+/* Pop-ups de confirmação: fundo levemente desfocado e translúcido */
+.confirm-overlay{background:rgba(0,0,0,.28)!important;backdrop-filter:blur(5px) saturate(120%)!important;-webkit-backdrop-filter:blur(5px) saturate(120%)!important}
+[data-theme=dark] .confirm-overlay{background:rgba(0,0,0,.34)!important}
+[data-theme=light] .confirm-overlay{background:rgba(15,23,42,.2)!important}
+</style>
 </body>
 
 
