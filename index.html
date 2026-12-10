@@ -1097,10 +1097,15 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 [data-theme=dark] .pf-btn-out{background:0 0!important;color:var(--red)!important;border:1px solid var(--redbd)!important}
 </style>
 <style id="perfil-editar-branco">
-/* Editar perfil branco no tema escuro (inclusive no modo Sistema escuro). Olho e Sair mantêm a cor original. */
-[data-theme=dark] .pf-act .pf-btn:not(.pf-btn-out){background:#FFFFFF!important;color:#0F1419!important}
+/* Botões brancos no tema escuro (inclusive no modo Sistema escuro):
+   Editar perfil (.tk-btn) e Baixar boletim (.hs-dl). Olho e Sair (.ico) mantêm a cor original. */
+[data-theme=dark] .tk-act .tk-btn:not(.ico),
+[data-theme=dark] .pf-act .pf-btn:not(.pf-btn-out),
+[data-theme=dark] .hs-dl{background:#FFFFFF!important;color:#0F1419!important;border-color:transparent!important}
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme=light]) .pf-act .pf-btn:not(.pf-btn-out){background:#FFFFFF!important;color:#0F1419!important}
+  :root:not([data-theme=light]) .tk-act .tk-btn:not(.ico),
+  :root:not([data-theme=light]) .pf-act .pf-btn:not(.pf-btn-out),
+  :root:not([data-theme=light]) .hs-dl{background:#FFFFFF!important;color:#0F1419!important;border-color:transparent!important}
 }
 </style>
 </body>
