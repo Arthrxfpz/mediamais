@@ -1078,7 +1078,6 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 [data-theme=dark] .modal-save-btn,
 [data-theme=dark] .amz-go,
 [data-theme=dark] .bd-btn,
-[data-theme=dark] .tk-btn,
 [data-theme=dark] .hist-open-btn{background:#0A84FF!important;color:#FFFFFF!important;border-color:transparent!important}
 [data-theme=dark] .amz-go svg,[data-theme=dark] .amz-btn svg{stroke:#FFFFFF!important}
 /* Seleções que já são brancas continuam brancas nas telas */
@@ -1096,6 +1095,13 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 [data-theme=dark] .amz-btn.sec{background:var(--bg4)!important;color:#FFFFFF!important}
 [data-theme=dark] .amz-btn:not(.red) svg{stroke:#0F1419!important}
 [data-theme=dark] .pf-btn-out{background:0 0!important;color:var(--red)!important;border:1px solid var(--redbd)!important}
+</style>
+<style id="perfil-editar-branco">
+/* Editar perfil branco no tema escuro (inclusive no modo Sistema escuro). Olho e Sair mantêm a cor original. */
+[data-theme=dark] .pf-act .pf-btn:not(.pf-btn-out){background:#FFFFFF!important;color:#0F1419!important}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .pf-act .pf-btn:not(.pf-btn-out){background:#FFFFFF!important;color:#0F1419!important}
+}
 </style>
 </body>
 
