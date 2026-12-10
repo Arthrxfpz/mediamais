@@ -835,6 +835,17 @@ html #amz-overlay .amz-tabs .amz-tab.on svg *{
 [data-theme=dark] .confirm-overlay{background:rgba(0,0,0,.34)!important}
 [data-theme=light] .confirm-overlay{background:rgba(15,23,42,.2)!important}
 </style>
+<style id="ss-grade-colors">
+/* Resultado: quadradinho do ícone removido */
+.rm-sec .rm-chip{display:none!important}
+/* Média final: cor segundo a nota (verde aprovado, laranja em risco, vermelho reprovado) */
+.ss-final.pass{color:var(--green)!important}
+.ss-final.warn{color:var(--amber)!important}
+.ss-final.fail{color:var(--red)!important}
+.ss-hero-main:has(.ss-final.pass) .ss-pbar i{background:var(--green)!important}
+.ss-hero-main:has(.ss-final.warn) .ss-pbar i{background:var(--amber)!important}
+.ss-hero-main:has(.ss-final.fail) .ss-pbar i{background:var(--red)!important}
+</style>
 </body>
 
 
