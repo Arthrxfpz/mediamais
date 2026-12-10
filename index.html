@@ -1076,7 +1076,6 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 <style id="site-azul-branco-escuro">
 /* Tema escuro em todo o site: botões de ação em azul, seleções principais em branco */
 [data-theme=dark] .modal-save-btn,
-[data-theme=dark] .amz-btn,
 [data-theme=dark] .amz-go,
 [data-theme=dark] .bd-btn,
 [data-theme=dark] .tk-btn,
@@ -1089,6 +1088,14 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 /* Links e destaques em azul */
 [data-theme=dark] .lge-link,[data-theme=dark] .lge-pop-b b{color:#0A84FF!important}
 [data-theme=dark] .settings-toggle-row.on .settings-switch{background:#0A84FF!important}
+</style>
+<style id="perfil-amizades-branco">
+/* Perfil e Amizades no tema escuro: ações em branco; Sair e o olho mantêm a cor original */
+[data-theme=dark] .pf-btn:not(.pf-btn-out),
+[data-theme=dark] .amz-btn:not(.red):not(.sec){background:#FFFFFF!important;color:#0F1419!important;border-color:transparent!important}
+[data-theme=dark] .amz-btn.sec{background:var(--bg4)!important;color:#FFFFFF!important}
+[data-theme=dark] .amz-btn:not(.red) svg{stroke:#0F1419!important}
+[data-theme=dark] .pf-btn-out{background:0 0!important;color:var(--red)!important;border:1px solid var(--redbd)!important}
 </style>
 </body>
 
