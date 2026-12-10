@@ -1060,12 +1060,35 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 [data-theme=dark] .live-banner .lb-sub{color:#FFFFFF}
 </style>
 <style id="status-neutro">
-/* Banners de status (Em aula, Entre aulas, Recreio): cor neutra, igual ao "Para iniciar" */
+/* Banners de status (Em aula, Entre aulas, Recreio): fundo e borda neutros; legenda e bolinha mantêm a cor de status */
 .live-banner.in-class,.live-banner.between,.live-banner.break-time{background:var(--bg1)!important;border:1px solid var(--line2)!important;box-shadow:none!important}
-.live-banner.in-class .lb-tag,.live-banner.between .lb-tag,.live-banner.break-time .lb-tag{color:var(--t3)!important}
-.live-banner.in-class .lb-tag .dot,.live-banner.between .lb-tag .dot,.live-banner.break-time .lb-tag .dot{background:var(--t3)!important}
 .live-banner.in-class .lb-main span,.live-banner.between .lb-main span,.live-banner.break-time .lb-main span{color:inherit!important}
 [data-theme=light] .live-banner:not(.weekend){border-left:1px solid rgba(15,23,42,.1)!important}
+</style>
+<style id="azul-branco-escuro">
+/* Tema escuro: branco para seleção principal, azul para destaques */
+[data-theme=dark] .day-selector .day-btn.active{background:#FFFFFF!important;color:#0F1419!important}
+[data-theme=dark] .sched-now-badge{background:#FFFFFF!important;color:#0F1419!important}
+[data-theme=dark] .lge-submit,[data-theme=dark] .lg-btn{background:#FFFFFF!important;color:#0F1419!important}
+[data-theme=dark] .lge-link,[data-theme=dark] .tab-btn.on-blue{color:#0A84FF}
+[data-theme=dark] .settings-toggle-row.on .settings-switch{background:#0A84FF!important}
+</style>
+<style id="site-azul-branco-escuro">
+/* Tema escuro em todo o site: botões de ação em azul, seleções principais em branco */
+[data-theme=dark] .modal-save-btn,
+[data-theme=dark] .amz-btn,
+[data-theme=dark] .amz-go,
+[data-theme=dark] .bd-btn,
+[data-theme=dark] .tk-btn,
+[data-theme=dark] .hist-open-btn{background:#0A84FF!important;color:#FFFFFF!important;border-color:transparent!important}
+[data-theme=dark] .amz-go svg,[data-theme=dark] .amz-btn svg{stroke:#FFFFFF!important}
+/* Seleções que já são brancas continuam brancas nas telas */
+[data-theme=dark] .day-selector .day-btn.active,
+[data-theme=dark] .tab-btn.active,
+[data-theme=dark] .sched-now-badge{background:#FFFFFF!important;color:#0F1419!important}
+/* Links e destaques em azul */
+[data-theme=dark] .lge-link,[data-theme=dark] .lge-pop-b b{color:#0A84FF!important}
+[data-theme=dark] .settings-toggle-row.on .settings-switch{background:#0A84FF!important}
 </style>
 </body>
 
