@@ -1059,6 +1059,14 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 [data-theme=dark] .day-selector .day-btn:not(.active){color:#FFFFFF}
 [data-theme=dark] .live-banner .lb-sub{color:#FFFFFF}
 </style>
+<style id="status-neutro">
+/* Banners de status (Em aula, Entre aulas, Recreio): cor neutra, igual ao "Para iniciar" */
+.live-banner.in-class,.live-banner.between,.live-banner.break-time{background:var(--bg1)!important;border:1px solid var(--line2)!important;box-shadow:none!important}
+.live-banner.in-class .lb-tag,.live-banner.between .lb-tag,.live-banner.break-time .lb-tag{color:var(--t3)!important}
+.live-banner.in-class .lb-tag .dot,.live-banner.between .lb-tag .dot,.live-banner.break-time .lb-tag .dot{background:var(--t3)!important}
+.live-banner.in-class .lb-main span,.live-banner.between .lb-main span,.live-banner.break-time .lb-main span{color:inherit!important}
+[data-theme=light] .live-banner:not(.weekend){border-left:1px solid rgba(15,23,42,.1)!important}
+</style>
 </body>
 
 
