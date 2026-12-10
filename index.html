@@ -1046,18 +1046,8 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
 .lge-pop-b b{color:#0A84FF!important}
 </style>
 <style id="horarios-branco">
-/* Aba Horários no tema escuro: textos e ícones cinzas viram brancos */
-[data-theme=dark] .schedule-list,
-[data-theme=dark] .day-selector,
-[data-theme=dark] .live-banner{--t2:#FFFFFF;--t3:#FFFFFF;--t4:#FFFFFF}
-[data-theme=dark] .schedule-list svg,
-[data-theme=dark] .day-selector svg,
-[data-theme=dark] .live-banner svg{color:#FFFFFF}
-[data-theme=dark] .schedule-list .sched-item span,
-[data-theme=dark] .schedule-list .sched-item div,
-[data-theme=dark] .schedule-list .sched-item b{color:#FFFFFF}
-[data-theme=dark] .day-selector .day-btn:not(.active){color:#FFFFFF}
-[data-theme=dark] .live-banner .lb-sub{color:#FFFFFF}
+/* Recreio (ex.: 15:50 — RECREIO) branco no tema escuro; demais textos mantêm o padrão */
+[data-theme=dark] .sched-break,[data-theme=dark] .sched-break *{color:#FFFFFF!important}
 </style>
 <style id="status-neutro">
 /* Banners de status (Em aula, Entre aulas, Recreio): fundo e borda neutros; legenda e bolinha mantêm a cor de status */
@@ -1107,6 +1097,12 @@ import{getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPas
   :root:not([data-theme=light]) .pf-act .pf-btn:not(.pf-btn-out),
   :root:not([data-theme=light]) .hs-dl{background:#FFFFFF!important;color:#0F1419!important;border-color:transparent!important}
 }
+</style>
+<style id="boletim-btn">
+html body [data-theme=dark] button.hs-dl,html body [data-theme=dark] [data-hs=dl],
+html body button.hs-dl[data-hs=dl]{background-color:#FFFFFF!important;background-image:none!important;color:#0F1419!important}
+html body [data-theme=light] button.hs-dl,html body [data-theme=light] [data-hs=dl]{background-color:#0F1419!important;background-image:none!important;color:#FFFFFF!important}
+html body [data-theme=light] button.hs-dl{background-color:#0F1419!important;color:#FFFFFF!important}
 </style>
 </body>
 
